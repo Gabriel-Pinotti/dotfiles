@@ -1,0 +1,9 @@
+[mgr]
+prepend_keymap = [
+	{ on = "w", run = 'shell "nohup kitty --working-directory \"$CWD\" &"', block = false, desc = "Abrir kitty aqui" },
+	{ on = "<Enter>", run = "plugin smart-enter", desc = "Entrar no diretório ou abrir arquivo" },
+	{ on = "[", run = "arrow -1", desc = "Subir" },
+	{ on = "]", run = "arrow 1", desc = "Descer" },
+	{ on = "<Backspace>", run = "leave", desc = "Voltar uma pasta" },
+]
+

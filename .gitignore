@@ -1,0 +1,35 @@
+*
+!.gitignore
+!README.md
+
+# Dunst, notification manager
+!dunst/
+!dunst/**
+
+# Easy effects, audio tweaks
+!easyeffects/
+!easyeffects/**
+
+# Hyprland, WM
+!hypr/
+!hypr/**
+
+# Kitty, terminal
+!kitty/
+!kitty/**
+
+# Waybar, Wayland bar
+!waybar/
+!waybar/**
+
+# Wlogout, logout screen
+!wlogout/
+!wlogout/**
+
+# Wofi, app launcher
+!wofi/
+!wofi/**
+
+# Yazi, file manager
+!yazi/
+!yazi/**

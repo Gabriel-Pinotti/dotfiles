@@ -1,0 +1,49 @@
+* {
+    font-family: 'NotoSans Nerd Font', sans-serif;
+    background: transparent;
+}
+
+window {
+    background: rgba(20, 18, 30, 0.95);
+}
+
+button {
+    color: #d4b4f0;
+    background: rgba(180, 140, 230, 0.08);
+    border: 1px solid rgba(180, 140, 230, 0.2);
+    border-radius: 12px;
+    margin: 0 16px;
+    padding: 24px 48px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: rgba(180, 140, 230, 0.2);
+    border-color: rgba(210, 170, 255, 0.5);
+    color: #ead4ff;
+}
+
+button:focus {
+    outline: none;
+}
+
+#reboot {
+    background-image: url("/usr/share/wlogout/icons/reboot.png");
+}
+
+#shutdown {
+    background-image: url("/usr/share/wlogout/icons/shutdown.png");
+}
+#lock {
+    background-image: url("/usr/share/wlogout/icons/lock.png");
+}
+
+#lock, #reboot, #shutdown {
+    background-size: 40px 40px;
+    background-repeat: no-repeat;
+    background-position: center 30%;
+    padding-top: 80px;
+}

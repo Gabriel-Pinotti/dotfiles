@@ -1,0 +1,214 @@
+/* --- Global Styles --- */
+* {
+  font-family: 'SF Pro Text', 'Inter', 'Segoe UI, NotoSans Nerd Font', sans-serif;
+  font-size: 13px;
+  min-height: 0;
+  padding-right: 0px;
+  padding-left: 0px;
+  padding-bottom: 0px;
+}
+
+/* --- Waybar Container --- */
+#waybar {
+  background: transparent;
+  color: #f0d0d0;
+  margin: 0px;
+  font-weight: 500;
+}
+
+/* --- Left Modules (Individual, Fully Rounded Blocks) --- */
+#workspaces,
+#custom-uptime,
+#mpris,
+#custom-skip,
+#custom-rewind,
+#cpu {
+  background-color: #1a0d0d;
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  min-width: 0;
+  border: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+#workspaces {
+  padding: 2px;
+  margin-left: 7px;
+  margin-right: 5px;
+}
+
+#custom-uptime {
+  margin-right: 5px;
+}
+
+#custom-rewind {
+  margin-left: 0px;
+}
+
+#mpris {
+  margin-left: 5px;
+  min-width: 220px;
+}
+
+#custom-skip {
+  margin-left: 5px;
+}
+
+/* Hover effects */
+#custom-uptime:hover,
+#mpris:hover,
+#custom-skip:hover,
+#custom-rewind:hover,
+#cpu:hover {
+  background-color: rgb(42, 20, 20);
+}
+
+#workspaces button {
+  color: #e8a0a0;
+  border-radius: 5px;
+  padding: 0.3rem 0.6rem;
+  background: transparent;
+  transition: all 0.2s ease-in-out;
+  border: none;
+  outline: none;
+}
+
+#workspaces button.active {
+  color: #e8192c;
+  background-color: rgba(232, 25, 44, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(232, 25, 44, 0.2);
+}
+
+#workspaces button:hover {
+  background: rgb(42, 20, 20);
+  color: #f0d0d0;
+}
+
+/* --- Center Module --- */
+#clock {
+  background-color: #1a0d0d;
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(232, 25, 44, 0.2);
+  min-width: 0;
+  border: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+#clock:hover {
+  background-color: rgb(42, 20, 20);
+}
+
+#custom-pomodoro {
+    background-color: #1a0d0d;
+    padding: 0.3rem 0.7rem;
+    margin: 5px 0px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    min-width: 0;
+    border: none;
+    outline: none;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out, outline 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    color: #e8a0a0;
+    font-weight: 600;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+#custom-pomodoro:hover {
+    background-color: rgb(42, 20, 20);
+    color: #f0d0d0;
+    outline: 1px solid rgba(255, 255, 255, 0.1);
+    outline-offset: -1px;
+}
+
+#custom-pomodoro.work,
+#custom-pomodoro.break {
+  color: #e8192c;
+  background-color: rgba(232, 25, 44, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(232, 25, 44, 0.2);
+  outline: none;
+}
+
+/* --- Right Modules (Seamless Bar) --- */
+#network,
+#pulseaudio,
+#custom-dnd {
+  background-color: #1a0d0d;
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 0;
+  box-shadow: none;
+  min-width: 0;
+  border: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+#network:hover,
+#pulseaudio:hover,
+#custom-dnd:hover {
+  background-color: rgb(42, 20, 20);
+}
+
+#network {
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+#custom-dnd {
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+  margin-right: 7px;
+}
+
+/* --- Colors --- */
+#custom-uptime {
+  color: #e8a0a0;
+}
+
+#cpu {
+  color: #f0d0d0;
+  margin-right: 5px;
+  border-radius: 6px;
+}
+
+#clock {
+  color: #e8192c;
+  font-weight: 500;
+}
+
+#pulseaudio {
+  color: #f0d0d0;
+}
+
+#custom-dnd {
+  color: #f0d0d0;
+}
+
+#network {
+  color: #f0d0d0;
+}
+
+#network.disconnected {
+  color: #ff6677;
+}
+
+#custom-skip,
+#custom-rewind {
+  font-size: 18px;
+}
+
+/* --- Tooltip Styles --- */
+tooltip {
+  background-color: #1a0d0d;
+  color: #f0d0d0;
+  padding: 5px 12px;
+  margin: 5px 0px;
+  border-radius: 6px;
+  border: 1px solid rgba(232, 25, 44, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-size: 12px;
+}

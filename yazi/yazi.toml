@@ -1,0 +1,5 @@
+[opener]
+edit = [
+	{ run = 'nano "$@"', block = true },
+]
+
