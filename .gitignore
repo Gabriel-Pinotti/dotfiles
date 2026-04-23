@@ -1,6 +1,7 @@
 *
 !.gitignore
 !README.md
+!.bashrc
 
 # Dunst, notification manager
 !dunst/
