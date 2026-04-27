@@ -7,11 +7,12 @@ inputDevice=alsa_input.usb-Corsair_CORSAIR_HS80_RGB_Wireless_Gaming_Receiver_1e6
 [StreamOutputs]
 mostUsedPresets=bassboost
 outputDevice=alsa_output.usb-Corsair_CORSAIR_HS80_RGB_Wireless_Gaming_Receiver_1e6a8cbd00070217-00.analog-stereo
-plugins=equalizer#0,stereo_tools#0
+plugins=equalizer#0,stereo_tools#0,bass_enhancer#0
+pluginsListWidth=288
 usedPresets=bassboost:1
 visiblePage=pluginsPage
-visiblePlugin=stereo_tools#0
+visiblePlugin=bass_enhancer#0
 
 [Window]
-height=1154
-width=612
+height=1175
+width=1251
